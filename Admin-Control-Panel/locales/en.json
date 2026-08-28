@@ -1,0 +1,219 @@
+{
+  "login": {
+    "success": "Logged in successfully",
+    "invalid": "Invalid login credentials",
+    "error": "An error occurred during login",
+    "title": "Admin Dashboard",
+    "subtitle": "Sign in to continue",
+    "emailPlaceholder": "Email",
+    "passwordPlaceholder": "Password",
+    "signIn": "Sign In",
+    "demo": "For demo: admin@hospital.com / admin123",
+    "validation": {
+      "emailRequired": "Please enter your email",
+      "emailInvalid": "Invalid email address",
+      "passwordRequired": "Please enter your password",
+      "passwordMin": "Password must be at least 6 characters"
+    }
+  },
+  "users": {
+    "user": "User",
+    "phone": "Phone",
+    "status": "Status",
+    "filter": "Filter by status",
+    "searchPlaceholder": "Search user (name, email, phone)...",
+    "all": "All Statuses",
+    "active": "Active",
+    "banned": "Banned",
+    "pending": "Pending",
+    "bookings": "Bookings",
+    "joinedDate": "Joined Date",
+    "actions": {
+      "view": "View",
+      "ban": "Ban",
+      "unban": "Unban"
+    },
+    "actionsLabel": "Actions",
+    "showTotal": "Total {total} users"
+  },
+  "specialties": {
+    "icon": "Icon",
+    "value": "Value",
+    "description": "Description",
+    "english": "English",
+    "french": "French",
+    "arabic": "Arabic",
+    "category": "Category",
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "add": "Add Specialty",
+    "addNew": "Add New Specialty",
+    "editTitle": "Edit Specialty",
+    "save": "Save",
+    "cancel": "Cancel",
+    "deleteConfirmTitle": "Are you sure you want to delete this specialty?",
+    "deleteConfirmContent": "This action cannot be undone",
+    "deleted": "Specialty deleted successfully",
+    "updated": "Specialty updated successfully",
+    "added": "Specialty added successfully",
+    "fillFields": "Please fill in all required fields",
+    "labels": {
+      "value": "Value",
+      "nameEn": "Name (English)",
+      "name": "Name",
+      "description": "Description",
+      "nameFr": "Name (French)",
+      "nameAr": "Name (Arabic)",
+      "category": "Category",
+      "icon": "Icon (Emoji)"
+    }
+    ,
+    "categories": {
+      "medical": "Medical",
+      "surgical": "Surgical"
+    },
+    "actionsLabel": "Actions",
+    "placeholders": {
+      "value": "cardiology",
+      "exampleEn": "Cardiology",
+      "exampleFr": "Cardiologie",
+      "exampleAr": "Cardiology",
+      "description": "Optional description",
+      "category": "medical"
+    }
+    ,
+    "addMultiple": "Add Multiple",
+    "addMultipleTitle": "Add Multiple Specialties",
+    "multiEmpty": "No specialties provided",
+    "duplicatesWarning": "The following specialties are already added:",
+    "saveAll": "Save All",
+    "multiLabel": "Enter one specialty name per line",
+    "multiPlaceholder": "Cardiology\nDermatology\nNeurology",
+    "processing": "Processing..."
+  },
+  "layout": {
+    "controlPanel": "Control Panel",
+    "doctors": "Doctors",
+    "bookings": "Bookings",
+    "users": "Users",
+    "specialties": "Specialties",
+    "settings": "Settings",
+    "logout": "Logout",
+    "admin": "Admin",
+    "adminDashboard": "Admin Dashboard",
+    "language": "Language",
+    "management": "Management"
+  }
+  ,
+  "common": {
+    "success": "Operation completed successfully",
+    "back": "Back",
+    "actions": "Actions",
+    "delete": "Delete",
+    "connectionError": "An error occurred while connecting"
+  }
+  ,
+  "dashboard": {
+    "cards": {
+      "totalDoctors": "Total Doctors",
+      "activeDoctors": "Active Doctors",
+      "newRegistrations7d": "New Registrations (7d)",
+      "openAppointments": "Open Appointments",
+      "pendingApprovals": "Pending Approvals",
+      "totalBookings": "Total Bookings"
+    },
+    "tables": {
+      "recentBookings": "Recent Bookings",
+      "pendingDoctors": "Pending Doctors"
+    },
+    "columns": {
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "date": "Date",
+      "status": "Status",
+      "name": "Name",
+      "specialty": "Specialty",
+      "actions": "Actions"
+    },
+    "viewAll": "view all",
+    "actions": {
+      "approve": "Approve",
+      "reject": "Reject"
+    }
+  },
+  "doctors": {
+    "columns": {
+      "name": "Doctor",
+      "specialty": "Specialty",
+      "status": "Status",
+      "bookings": "Bookings"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "searchPlaceholder": "search for a doctor...",
+    "add": "Add a doctor",
+    "viewAll": "View all doctors",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "specialty": "Specialty",
+      "submit": "Create"
+    },
+    "messages": {
+      "approved": "The doctor has been approved",
+      "enabled": "The doctor account has been enabled",
+      "disabled": "The doctor account has been disabled",
+      "created": "Doctor created successfully",
+      "rejected": "The doctor has been rejected",
+      "error": "An error occurred"
+    }
+    ,
+    "actions": {
+      "approve": "Approve",
+      "reject": "Reject",
+      "disable": "Disable",
+      "enable": "Enable"
+    },
+    "confirmRejectTitle": "Confirm reject",
+    "confirmRejectContent": "Are you sure you want to reject this doctor?"
+  },
+  "confirm": {
+    "rejectTitle": "Confirm reject",
+    "rejectContent": "Are you sure you want to reject this doctor?"
+  },
+  "bookings": {
+    "columns": {
+      "number": "Booking number",
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "date": "Date",
+      "time": "Time",
+      "specialty": "Specialty",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "all": "All statuses"
+    },
+    "placeholders": {
+      "search": "Searching for a reservation...",
+      "filter": "Filter by status",
+      "fromDate": "From date",
+      "toDate": "To date"
+    },
+    "actions": {
+      "export": "Export CSV",
+      "view": "View",
+      "edit": "Edit"
+    },
+    "showTotal": "Total {total} bookings"
+  }
+}
